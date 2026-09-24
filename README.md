@@ -35,6 +35,3 @@ The dataset contains applicant demographics, income, credit score, DTI ratio, sa
 
 **Data → Preprocessing → EDA → Feature Engineering → Model Training → Evaluation**
 
-## Author
-
-**Pankaj Rathi**
